@@ -1,4 +1,5 @@
-# WebHackingTools
+# Bug_Hunter-Auto
+
 
 A high-performance, reliable security tools installer for penetration testing and bug bounty hunting. This script automates the installation of 50+ essential security tools across multiple categories.
 
